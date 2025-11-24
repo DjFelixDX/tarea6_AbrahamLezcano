@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirigiendo a Proyecto Multimedia</title>
+  <meta http-equiv="refresh" content="2;url=proyecto-multimedia/index.html">
+  <script>
+    window.location.replace("proyecto-multimedia/index.html");
+  </script>
+  <style>
+    body { text-align: center; margin-top: 70px; font-family: sans-serif; background: #fafafa; }
+    .loader { 
+      margin: 24px auto;
+      border: 8px solid #e0e0e0;
+      border-top: 8px solid #fbc02d;
+      border-radius: 50%;
+      width: 45px; height: 45px;
+      animation: spin 1.2s linear infinite;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg);}
+      100% { transform: rotate(360deg);}
+    }
+  </style>
+</head>
+<body>
+  <h2>Redirigiendo a Proyecto Multimedia...</h2>
+  <div class="loader"></div>
+  <p>Si no eres redirigido automáticamente, <a href="proyecto-multimedia/index.html">haz clic aquí</a>.</p>
+</body>
+</html>
